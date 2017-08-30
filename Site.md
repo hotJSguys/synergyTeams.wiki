@@ -16,4 +16,3 @@
 
 ### набор тегов:
 ['backend', 'frontend', 'android', 'ios', 'mobile', 'low level', 'desktop gui', 'desktop backend']
-     мб еще надо добавить
