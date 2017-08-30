@@ -15,4 +15,4 @@
 
 
 ### набор тегов:
-['backend', 'frontend', 'android', 'ios', 'mobile', 'low level', 'desktop gui', 'desktop backend']
+```['backend', 'frontend', 'android', 'ios', 'mobile', 'low level', 'desktop gui', 'desktop backend']```
