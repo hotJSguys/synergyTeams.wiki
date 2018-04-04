@@ -10,7 +10,7 @@ All prefixed with /api
   * PUT / {password: string, body: string}
  
 * /project
-  * GET / => Project[]
+  * GET / {from?: number, limit?: number} => Project[]
   * GET /:projectId => Project
   * POST / {header: string, text: string}
   * PUT /:projectId {header?: string, text?: string}
