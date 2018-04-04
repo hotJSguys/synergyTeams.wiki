@@ -23,7 +23,8 @@ Array<{
             decline?: number[]  // ids of participationRequest
             name?: string
             id: number          // placement id
-        }>```
+        }>
+```
     * DELETE / number[] (placement ids)
 
 * /participation
