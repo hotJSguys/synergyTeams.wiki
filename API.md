@@ -17,7 +17,8 @@ All prefixed with /api
   * DELETE /:projectId
   * /:projectId/placement
     * POST / string[] (placement names)
-    * PUT / ```
+    * PUT / 
+```
 Array<{
             accept?: number     // id of participationRequest
             decline?: number[]  // ids of participationRequest
