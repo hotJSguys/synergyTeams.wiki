@@ -17,17 +17,18 @@ All prefixed with /api
   * DELETE /:projectId
   * /:projectId/placement
     * POST / string[] (placement names)
-    * PUT / 
+    * PUT / DeletePlacementsStructure 
+    * DELETE / number[] (placement ids)
+
+* /participation
+  * POST / {placementId: number}
+  * DELETE /:participationRequestId
+
 ```
-Array<{
+DeletePlacementsStructure: Array<{
             accept?: number     // id of participationRequest
             decline?: number[]  // ids of participationRequest
             name?: string
             id: number          // placement id
         }>
 ```
-    * DELETE / number[] (placement ids)
-
-* /participation
-  * POST / {placementId: number}
-  * DELETE /:participationRequestId
