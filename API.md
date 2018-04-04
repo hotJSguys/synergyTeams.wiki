@@ -8,8 +8,6 @@ All prefixed with /api
   * GET /:username => User
   * POST / {username: string, password: string}
   * PUT / {password: string, body: string}
-  * POST /participate/:placementId
-  * DELETE /participate/:participationRequestId
  
 * /project
   * GET / => Project[]
@@ -26,6 +24,7 @@ All prefixed with /api
             id: number          // placement id
         }>
     * DELETE / number[] (placement ids)
+
 * /participation
   * POST / {placementId: number}
   * DELETE /:participationRequestId
