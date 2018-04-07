@@ -1,1 +1,1 @@
-Welcome to the group_coding wiki!
+Welcome to the wiki!
