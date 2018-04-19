@@ -35,7 +35,7 @@ interface PlacementUpdate {
   * GET  /project/:projectId => CommentExtended[]
   * GET  /user/:username => {limit?:number,offset?: number} => Comment[]
 ```typescript
-interface CommentExtended {
+interface CommentExtended extends Comment {
     children: CommentExtended[]
 }
 
