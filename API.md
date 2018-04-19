@@ -30,6 +30,16 @@ interface PlacementUpdate {
 }
 
 ```
+* /comment
+  * POST /project/:projectId {message: string, parentCommentId?: number | null} => number (id)
+  * GET  /project/:projectId => CommentExtended[]
+  * GET  /user/:username => {limit?:number,offset?: number} => Comment[]
+```typescript
+interface CommentExtended {
+    children: CommentExtended[]
+}
+
+```
 
 * /participation
   * POST / {placementId: number}
