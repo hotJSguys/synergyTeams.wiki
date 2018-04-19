@@ -13,11 +13,11 @@ All prefixed with /api
 * /project
   * GET / {from?: number, limit?: number} => Project[]
   * GET /:projectId => Project
-  * POST / {header: string, text: string}
+  * POST / {header: string, text: string} => id (number)
   * PUT /:projectId {header?: string, text?: string}
   * DELETE /:projectId
 
-* /project/:projectId/placement
+* /placement/project/:projectId
   * POST / string[] (placement names)
   * PUT / PlacementUpdate[]
   * DELETE / number[] (placement ids)
@@ -42,6 +42,6 @@ interface CommentExtended extends Comment {
 ```
 
 * /participation
-  * POST / {placementId: number}
+  * POST /placement/:placementId => number (id)
   * DELETE /:participationRequestId
 
